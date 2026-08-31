@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+data/
+*.db
+*.db-journal
+*.log
+.venv/
+venv/
+.pytest_cache/
+supervisord.pid
+supervisor.sock
